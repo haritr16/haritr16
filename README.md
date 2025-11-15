@@ -15,7 +15,7 @@ Software Developer specializing in Cloud Technologies and DevOps | Passionate ab
 
 ## 🔧 Technologies & Tools
 
-### 🚀 DevOps & Cloud
+### 🖥️ DevOps & Cloud
 `Docker` · `Kubernetes` · `Terraform` · `GitHub Actions` · `Git` ·  
 `AWS` · `Azure` · `GCP` · `Linux`
 
@@ -43,13 +43,12 @@ Software Developer specializing in Cloud Technologies and DevOps | Passionate ab
 
 ---
 
-
 ## 📫 Connect With Me
+[![LinkedIn](https://cdn-icons-png.flaticon.com/24/174/174857.png)](https://www.linkedin.com/in/hariharan-t-r)   
 
-💼 Open to **DevOps, Cloud, Platform, and Software Engineering** roles
-[![LinkedIn](https://cdn-icons-png.flaticon.com/24/174/174857.png)](https://www.linkedin.com/in/hariharan-t-r)
+---
 
-
+💼 Open to **DevOps, Cloud, Platform, and Software Engineering** roles  
 ---
 
 ### ⚡ Thanks for visiting!
